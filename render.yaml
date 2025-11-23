@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: java-sentiment-ai
+    env: docker
+    plan: free
+    region: singapore
+    branch: main
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: PORT
+        value: 8081
